@@ -1,4 +1,8 @@
 #!/usr/bin/python3
 for i in range(10):
-    for j in range(i + 1, 10):
-        print("{:02d}".format(i * 10 + j), end=", " if i != 8 or j != 9 else "\n")
+    for j in range(10):
+        if (i != j and i < j) and i < 9:
+            if (i == 8 and j == 9):
+                print('{0}{1}'.format(i, j))
+            else:
+                print('{0}{1}, '.format(i, j), end='')
